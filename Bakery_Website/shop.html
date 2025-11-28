@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Bakery Website</title>
+    <link rel="stylesheet" href="bakery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="top-bar">
+        <span>Free Deliver Above 999</span>
+        <span>Get 25% Off for first order</span>
+        <span class="call">Call-123-456-789</span>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="circle">
+                <h2>Bakery</h2>
+            </div>
+        </div>
+
+        <div class="search_nav">
+            <div class="search-box" id="myInput">
+                <input type="text"  id="inputvalue" placeholder="Search product">
+                <a href="#"><button><i class="fa fa-search"></i></button></a>
+            </div>
+
+            <nav class="menu">
+                <a href="home1.html">Home</a>
+                <a href="" class="active">Shop</a>
+                <a href="categories.html">Categories</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact us</a>
+            </nav>
+        </div>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="bakery_images/profile.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal_information.html">Personal Information</a>
+                    <a href="myorder.html">My order</a>
+                    <a href="tracking_order.html">Tracking order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <a href="cart.html" class="icon1"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="home1.html" class="icon1"><i class="fa-regular fa-bell"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section1"></section>        
+        <div class="container">
+            <aside class="sidebar">
+                <h2>Filter Options</h2>
+
+                <div class="filter-box">
+                    <h3>Category</h3>
+                    <label><input type="checkbox"> Cakes</label>
+                    <label><input type="checkbox"> Pastries</label>
+                    <label><input type="checkbox"> Breads</label>
+                    <label><input type="checkbox"> Cookies & Biscuits</label>
+                    <label><input type="checkbox"> Seasonal Specials</label>
+                </div>
+
+                <div class="filter-box">
+                    <h3 class="filter-price">Price</h3>
+
+                    <p class="price-values">
+                        $<span id="minValue">56</span> — $<span id="maxValue">345</span>
+                    </p>
+
+                    <div class="price-slider">
+                        <input type="range" min="56" max="345" value="56" id="minRange">
+                        <input type="range" min="56" max="345" value="345" id="maxRange">
+                    </div>
+                </div>
+
+                <div class="filter-box">
+                    <h3>Maintenance</h3>
+                    <label><input type="checkbox"> Low</label>
+                    <label><input type="checkbox"> High</label>
+                    <label><input type="checkbox"> Medium</label>
+                </div>
+
+                <div class="filter-box">
+                    <h3>Availability</h3>
+                    <label><input type="checkbox"> In Stock</label>
+                    <label><input type="checkbox"> Out Of Stock</label>
+                </div>
+
+                <div class="filter-box">
+                    <h3>Ratings</h3>
+                    <label><input type="checkbox"> 5 Star <span style="color: rgb(196, 209, 16);">★★★★★</span></label>
+                    <label><input type="checkbox"> 4 Star & Above</label>
+                </div>
+
+                <a href="cakemenu.html"><button class="submit-btn">Submit</button></a>
+            </aside>
+            
+            <div class="products">
+                <h1 class="title">Shop Categories</h1>
+                <div class="grid">
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category1.png" alt="">
+                        <div class="card-body">
+                            <h4>Pastries</h4>
+                            <div class="price-cart">
+                                <p class="price">$349</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category2.png" alt="">
+                        <div class="card-body">
+                            <h4>Bread and biscuits</h4>
+                            <div class="price-cart">
+                                <p class="price">$747</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category3.png" alt="">
+                        <div class="card-body">
+                            <h4>Birthday Cakes Butter</h4>
+                            <div class="price-cart">
+                                <p class="price">$658</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category4.png" alt="">
+                        <div class="card-body">
+                            <h4>Muffins & Cupcakes</h4>
+                            <div class="price-cart">
+                                <p class="price">$566</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category5.png" alt="">
+                        <div class="card-body">
+                            <h4>Pies & Tarts</h4>
+                            <div class="price-cart">
+                                <p class="price">$445</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category6.png" alt="">
+                        <div class="card-body">
+                            <h4>Savory Bakes</h4>
+                            <div class="price-cart">
+                                <p class="price">$398</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category7.png" alt="">
+                        <div class="card-body">
+                            <h4>Gift Boxes & Hampers</h4>
+                            <div class="price-cart">
+                                <p class="price">$779</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category8.png" alt="">
+                        <div class="card-body">
+                            <h4>Birthday Cakes gold</h4>
+                            <div class="price-cart">
+                                <p class="price">$849</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+
+                    <div class="card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="bakery_images/category9.png" alt="">
+                        <div class="card-body">
+                            <h4>Vegan & Gluten-Free</h4>
+                            <div class="price-cart">
+                                <p class="price">$899</p>
+                                <a href="cart.html"><button class="add-btn">Add <i class="fa-solid fa-bag-shopping"></i></button></a>
+                            </div>
+                        </div>
+                        <a href="cart.html"><button class="buy-btn">Buy now</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="logo">
+                <div class="circle footer-circle">
+                    <h2>Bakery</h2>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>Checkup</li>
+                    <li>FAQ</li>
+                    <li>Return</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Company</li>
+                    <li>About us</li>
+                    <li>Blogs</li>
+                    <li>Contact us</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Our information</li>
+                    <li>Privacy</li>
+                    <li>Terms and Condition</li>
+                    <li>Customer Feed back</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Mobile: 123-456-789</li>
+                    <li>Email: Bakery@gmail.com</li>
+                    <li>Address: 12,,north city-001</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Bakery.co. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const input = document.getElementById('myInput');
+        const inp = document.getElementById("inputvalue")
+
+        input.addEventListener('click', function() {
+            inp.value = "Browny birthday cake";
+        });
+
+        function toggleMenu() {
+            const menu = document.getElementById('dropdownMenu');
+            menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+        }
+
+        window.addEventListener('click', function(e) {
+            if (!e.target.closest('.profile-menu')) {
+                document.getElementById('dropdownMenu').style.display = 'none';
+            }
+        });
+
+        let minRange = document.getElementById("minRange");
+        let maxRange = document.getElementById("maxRange");
+        let minValue = document.getElementById("minValue");
+        let maxValue = document.getElementById("maxValue");
+
+        minRange.addEventListener("input", () => {
+            if (parseInt(minRange.value) >= parseInt(maxRange.value)) {
+                minRange.value = maxRange.value - 10;
+            }
+            minValue.textContent = minRange.value;
+        });
+
+        maxRange.addEventListener("input", () => {
+            if (parseInt(maxRange.value) <= parseInt(minRange.value)) {
+                maxRange.value = Number(minRange.value) + 10;
+            }
+            maxValue.textContent = maxRange.value;
+        });
+
+        document.querySelectorAll(".wishlist-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                btn.classList.toggle("active");
+            });
+        });
+    </script>
+
+
+</body>
+</html>

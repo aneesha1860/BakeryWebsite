@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bakery Website</title>
+    <link rel="stylesheet" href="bakery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="top-bar">
+        <span>Free Deliver Above 999</span>
+        <span>Get 25% Off for first order</span>
+        <span class="call">Call-123-456-789</span>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="circle">
+                <h2>Bakery</h2>
+            </div>
+        </div>
+
+        <div class="search_nav">
+            <div class="search-box" id="myInput">
+                <input type="text"  id="inputvalue" placeholder="Search product">
+                <a href="birthdaycakesection.html"><button><i class="fa fa-search"></i></button></a>
+            </div>
+
+            <nav class="menu">
+                <a href="home1.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="categories.html">Categories</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="blog.html">Blog</a>
+                <a href="#" class="active">Contact us</a>
+            </nav>
+        </div>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="bakery_images/profile.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal_information.html">Personal Information</a>
+                    <a href="myorder.html">My order</a>
+                    <a href="tracking_order.html">Tracking order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <a href="cart.html" class="icon1"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="home1.html" class="icon1"><i class="fa-regular fa-bell"></i></a>
+        </div>
+    </header>
+
+    <main style="background-color: rgba(249, 203, 203, 0.3)">
+        <img src="bakery_images/customer.png" alt="customer care" class="contact-image">
+        <section class="contact-page">
+            <h3>We're here to help your BAKERY ITEMS</h3>
+            <p class="text1">Have questions about our products, orders, or PACKAGE advice? Our team is happy to assist you. </p>
+            <p>Our team is always ready to assist you. Whether you're looking for course recommendations, facing technical issues, or simply want to share your thoughts - we'd love to hear from you.</p>
+
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-section">
+                <img src="bakery_images/address.png" alt="address" class="address-image">
+                <div class="address">
+                    <h3>Address:</h3>
+                    <p>123 Creative learn street, Roman City, TX 54321</p>
+                </div>
+            </div>
+
+            <div class="contact-section1">
+                <img src="bakery_images/phone.png" alt="" class="phone-image">
+                <div class="follow">
+                    <h3>Phone:</h3>
+                    <p>+1 234 567 890</p>
+                </div>
+            </div>
+
+            <div class="contact-section1">
+                <img src="bakery_images/followus.png" alt="follow us" class="follow-image">
+                <div class="follow">
+                    <h3>Follow Us</h3>
+                    <p>[Instagram, Facebook]</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="logo">
+                <div class="circle footer-circle">
+                    <h2>Bakery</h2>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>Checkup</li>
+                    <li>FAQ</li>
+                    <li>Return</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Company</li>
+                    <li>About us</li>
+                    <li>Blogs</li>
+                    <li>Contact us</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Our information</li>
+                    <li>Privacy</li>
+                    <li>Terms and Condition</li>
+                    <li>Customer Feed back</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Mobile: 123-456-789</li>
+                    <li>Email: Bakery@gmail.com</li>
+                    <li>Address: 12,,north city-001</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Bakery.co. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const input = document.getElementById('myInput');
+        const inp = document.getElementById("inputvalue")
+
+        input.addEventListener('click', function() {
+            inp.value = "Browny birthday cake";
+        });
+
+        function toggleMenu() {
+            const menu = document.getElementById('dropdownMenu');
+            menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+        }
+
+        window.addEventListener('click', function(e) {
+            if (!e.target.closest('.profile-menu')) {
+                document.getElementById('dropdownMenu').style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+</html>

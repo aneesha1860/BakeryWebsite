@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Bakery Website</title>
+    <link rel="stylesheet" href="bakery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="top-bar">
+        <span>Free Deliver Above 999</span>
+        <span>Get 25% Off for first order</span>
+        <span class="call">Call-123-456-789</span>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="circle">
+                <h2>Bakery</h2>
+            </div>
+        </div>
+
+        <div class="search_nav">
+            <div class="search-box" id="myInput">
+                <input type="text"  id="inputvalue" placeholder="Search product">
+                <a href="birthdaycakesection.html"><button><i class="fa fa-search"></i></button></a>
+            </div>
+
+            <nav class="menu">
+                <a href="home1.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="categories.html">Categories</a>
+                <a href="#" class="active">Gallery</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact us</a>
+            </nav>
+        </div>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="bakery_images/profile.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal_information.html">Personal Information</a>
+                    <a href="myorder.html">My order</a>
+                    <a href="tracking_order.html">Tracking order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <a href="cart.html" class="icon1"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="home1.html" class="icon1"><i class="fa-regular fa-bell"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="gallery-section">
+            <h2>Gallery</h2>
+            <h3>Our delicious creation</h3>
+            <p>From artisan breads to decadent pastries, each item is crafted with love and the finest ingredients</p>
+        </section>
+
+       <div class="flex-container">
+            <div class="image-box">
+                <img src="bakery_images/gallery1.png" alt="Image 1">
+            </div>
+            <div class="image-box">
+                <img src="bakery_images/gallery2.png" alt="Image 2">
+            </div>
+            <div class="image-box">
+                <img src="bakery_images/gallery3.png" alt="Image 3">
+            </div>
+            <div class="image-box">
+                <img src="bakery_images/gallery4.png" alt="Image 4">
+            </div>
+        </div>
+
+        <section class="arrivals">
+            <div class="carousel">
+
+                <div class="fixed-image" id="fixedImg">
+                    <img src="bakery_images/carousel1.png" alt="" />
+                </div>
+
+                <div class="carousel-track" id="track">
+                    <div class="arrival-item"><img src="bakery_images/carousel2.png"></div>
+                    <div class="arrival-item"><img src="bakery_images/birthdaysection.png"></div>
+                    <div class="arrival-item"><img src="bakery_images/category7.png"></div>
+                    <div class="arrival-item" style="opacity: 0.5;"><img src="bakery_images/carousel1.png"></div>
+                    <div class="arrival-item"><img src="bakery_images/carousel2.png"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="gallery-container">
+            <div class="gallery-items">
+                <img src="bakery_images/gallery3.png" alt="">
+                <h3>Decadent Chocolate Cake</h3>
+                <p>Rich chocolate layers with smooth ganache frosting</p>
+            </div>
+
+            <div class="gallery-items">
+                <img src="bakery_images/gallery4.png" alt="">
+                <h3>Buttery Croissant</h3>
+                <p>Flaky, buttery pastries baked fresh every morning</p>
+            </div>
+
+            <div class="gallery-items">
+                <img src="bakery_images/gallery2.png" alt="">
+                <h3>Artisan Sourdough</h3>
+                <p>Traditional sourdough with a perfect crust and tangy flavo</p>
+            </div>
+
+            <div class="gallery-items">
+                <img src="bakery_images/gallery1.png" alt="">
+                <h3>Artisan Bagels</h3>
+                <p>Hand-rolled bagels with various tappings and flavors</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="logo">
+                <div class="circle footer-circle">
+                    <h2>Bakery</h2>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>Checkup</li>
+                    <li>FAQ</li>
+                    <li>Return</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Company</li>
+                    <li>About us</li>
+                    <li>Blogs</li>
+                    <li>Contact us</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Our information</li>
+                    <li>Privacy</li>
+                    <li>Terms and Condition</li>
+                    <li>Customer Feed back</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Mobile: 123-456-789</li>
+                    <li>Email: Bakery@gmail.com</li>
+                    <li>Address: 12,,north city-001</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Bakery.co. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const input = document.getElementById('myInput');
+        const inp = document.getElementById("inputvalue")
+
+        input.addEventListener('click', function() {
+            inp.value = "Browny birthday cake";
+        });
+
+        function toggleMenu() {
+            const menu = document.getElementById('dropdownMenu');
+            menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+        }
+
+        window.addEventListener('click', function(e) {
+            if (!e.target.closest('.profile-menu')) {
+                document.getElementById('dropdownMenu').style.display = 'none';
+            }
+        });
+    </script>
+
+    <script>
+        const track = document.getElementById("track");
+        const fixedImg = document.getElementById("fixedImg");
+
+        let pos = 0;            
+        let speed = 3;          
+        let direction = 1;     
+
+        const limitRight = 100;          
+        const limitLeft  = -2200;       
+
+        function animate() {
+            pos += speed * direction;
+            track.style.transform = `translateX(${pos}px)`;
+
+            if (pos > limitRight) {
+                direction = -1;
+                fixedImg.style.zIndex = 10;   
+                track.style.zIndex = 1;
+            }
+
+            if (pos < limitLeft) {
+                direction = 1;
+                fixedImg.style.zIndex = 1;   
+                track.style.zIndex = 10;
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+
+    </script>
+
+</body>
+</html>
